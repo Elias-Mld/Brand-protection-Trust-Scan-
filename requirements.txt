@@ -1,0 +1,10 @@
+streamlit
+requests
+Pillow
+ImageHash
+exifread
+stepic
+fpdf2
+scikit-image
+numpy
+python-dotenv

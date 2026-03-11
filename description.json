@@ -1,0 +1,9 @@
+{
+  "contact_info": "contact@mabrand.com",
+  "assertions": [
+    {
+      "label": "c2pa.training-mining",
+      "data": { "entries": { "c2pa.ai_training": { "use": "not-allowed" } } }
+    }
+  ]
+}
